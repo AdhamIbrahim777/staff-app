@@ -1,0 +1,54 @@
+name: staff
+description: Staff - punch in/out, schedule, requests, payslips and inbox for field employees.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+  geolocator: ^13.0.1
+  image_picker: ^1.1.2
+  image: ^4.2.0
+  local_auth: ^2.3.0
+  connectivity_plus: ^6.0.5
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  package_info_plus: ^8.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/icon/icon-foreground.png
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/logo.png
+  color_dark: "#0E1A14"
+  image_dark: assets/images/logo.png
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/logo.png
+    color_dark: "#0E1A14"
+    image_dark: assets/images/logo.png
